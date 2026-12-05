@@ -113,6 +113,17 @@
                     <figcaption>Trasa spaceru: Koloseum → Piazza Venezia → Panteon</figcaption>
                 </figure>
 
+                
+                <figure>
+                    <canvas id="trasa-canvas" width="600" height="180"
+                            style="max-width: 100%; height: auto"
+                            role="img" aria-label="Schemat spaceru po Rzymie">
+                        Schemat spaceru po Rzymie. Kolejność przystanków podano pod rysunkiem.
+                    </canvas>
+
+                    <figcaption>Trasa spaceru: Koloseum → Piazza Venezia → Panteon.</figcaption>
+                </figure>
+
                 <h4>Plan spaceru do pobrania</h4>
 
                 <object data="./plan-rzym.pdf"
@@ -357,6 +368,49 @@
         oknoPakowania.addEventListener("close", function () {
             przyciskOtworz.focus();
         });
+    </script>
+
+
+    <script>
+        {
+            const canvas = document.getElementById("trasa-canvas");
+            const context = canvas.getContext("2d");
+
+            if (context) {
+                const stops = [
+                    { name: "Koloseum", x: 85, y: 105 },
+                    { name: "Piazza Venezia", x: 300, y: 40 },
+                    { name: "Panteon", x: 515, y: 105 },
+                ];
+
+                const [start, ...remainingStops] = stops;
+
+                context.strokeStyle = "#145a83";
+                context.lineWidth = 5;
+
+                context.beginPath();
+                context.moveTo(start.x, start.y);
+
+                for (const stop of remainingStops) {
+                    context.lineTo(stop.x, stop.y);
+                }
+
+                context.stroke();
+
+                context.font = "17px sans-serif";
+                context.textAlign = "center";
+
+                for (const stop of stops) {
+                    context.fillStyle = "#145a83";
+                    context.beginPath();
+                    context.arc(stop.x, stop.y, 9, 0, 2 * Math.PI);
+                    context.fill();
+
+                    context.fillStyle = "#222";
+                    context.fillText(stop.name, stop.x, stop.y + 30);
+                }
+            }
+        }
     </script>
 
 </body>

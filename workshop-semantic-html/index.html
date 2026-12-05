@@ -35,7 +35,7 @@
                 <li>Norwegia – Niesamowite fiordy i krajobrazy.</li>
                 <li>Francja – Warto zobaczyć wieżę Eiffla w Paryżu.</li>
                 <li>
-                    Włochy – Piękna architektura i pyszne jedzenie.
+                    <data value="IT">Włochy</data> – Piękna architektura i pyszne jedzenie.
                     <ul>
                         <li>Rzym</li>
                         <li>Wenecja</li>
@@ -48,10 +48,11 @@
 
         <section id="artykuly">
             <h2>Artykuły z podróży</h2>
+            <p>Przykładowy wynik dla hasła Rzym</p>
             <p>W tej sekcji dzielę się wspomnieniami i doświadczeniami z podróży.</p>
 
             <article id="weekend-w-rzymie">
-                <h3>Weekend w Rzymie</h3>
+                <h3>Weekend w <mark>Rzymie</mark></h3>
                 <p>Autorka: Lena | <time datetime="2026-05-15">15 maja 2026</time></p>
                 <p>Rzym zachwycił mnie zabytkami, wąskimi uliczkami i włoską kuchnią. Największe wrażenie zrobiło na mnie Koloseum oraz spacer po historycznym centrum.</p>
                 <p>Podczas wyjazdu przekonałam się, że <q>wszystkie drogi prowadzą do Rzymu</q>. Atmosfera miasta sprawiła, że z chęcią wróciłabym tam ponownie.</p>
@@ -59,6 +60,12 @@
                 <p>W planowaniu trasy pomogły mi mapy i <abbr title="Global Positioning System">GPS</abbr>. Więcej informacji o zabytkach można znaleźć na stronie <cite>Turismo Roma</cite>.</p>
                 <h4>Co warto zobaczyć?</h4>
                 <ul><li>Koloseum</li><li>Fontannę di Trevi</li><li>Panteon</li></ul>
+            
+                <p>
+                    <label for="trudnosc-spaceru">Trudność spaceru</label>
+                    <meter id="trudnosc-spaceru" min="1" max="5" value="2"></meter>
+                    2 na 5
+                </p>
             </article>
 
             <article id="wakacje-w-grecji">
@@ -120,13 +127,21 @@
         <section id="plan-podrozy">
             <h2>Plan mojej kolejnej podróży</h2>
             <p>Chciałabym pojechać do Japonii i zwiedzić Tokio oraz Kioto.</p>
+            
             <ol>
-                <li>Wybrać termin podróży.</li>
-                <li>Zarezerwować bilety lotnicze.</li>
-                <li>Znaleźć i zarezerwować nocleg.</li>
-                <li>Zaplanować trasę zwiedzania.</li>
-                <li>Spakować walizkę i przygotować dokumenty.</li>
+                <li>Wybór terminu – wykonane.</li>
+                <li>Rezerwacja lotu – wykonane.</li>
+                <li>Rezerwacja noclegu – wykonane.</li>
+                <li>Zaplanowanie trasy.</li>
+                <li>Pakowanie.</li>
             </ol>
+
+            <p>
+                <label for="postep-podrozy">Postęp przygotowań</label>
+                <progress id="postep-podrozy" value="3" max="5"></progress>
+                Ukończono 3 z 5 kroków
+            </p>
+
         
             <table>
                 <caption>Przykładowy budżet weekendu w Rzymie dla jednej osoby</caption>

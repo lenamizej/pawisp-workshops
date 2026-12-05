@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moje podróże - blog podróżniczy</title>
+</head>
+<body id="gora">
+
+    <nav>
+        <a href="#o-mnie">O mnie</a>
+        <a href="#kraje">Odwiedzone kraje</a>
+        <a href="#artykuly">Artykuły</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#plan-podrozy">Plan podróży</a>
+        <a href="#faq">FAQ</a>
+        </nav>
+
+    <main>
+        <section id="o-mnie">
+            <h2>O mnie</h2>
+            <p>Jestem studentką zainteresowaną projektowaniem interfejsów, programowaniem i odkrywaniem nowych miejsc. <strong>Najbardziej cenię podróże, podczas których mogę poznawać lokalną kulturę.</strong></p>
+            <p>Lubię zarówno aktywne wyjazdy w góry, jak i spokojne zwiedzanie miast. <em>Najważniejsze są dla mnie wspomnienia i nowe doświadczenia.</em> Inspiracji szukam na stronie <a href="https://www.nationalgeographic.com/travel" target="_blank" rel="noopener noreferrer">National Geographic Travel</a>.</p>
+            <figure>
+                <img src="img/moreArtPhoto.png" alt="Górski krajobraz z jeziorem i napisem The Adventurer Blog" width="217" height="246">
+                <figcaption>Inspiracja do kolejnych podróży.</figcaption>
+            </figure>
+        </section>
+
+        <section id="kraje">
+            <h2>Kraje, które odwiedziłam</h2>
+            <ul>
+                <li>Grecja – Piękne plaże i błękitne morze.</li>
+                <li>Norwegia – Niesamowite fiordy i krajobrazy.</li>
+                <li>Francja – Warto zobaczyć wieżę Eiffla w Paryżu.</li>
+                <li>
+                    <data value="IT">Włochy</data> – Piękna architektura i pyszne jedzenie.
+                    <ul>
+                        <li>Rzym</li>
+                        <li>Wenecja</li>
+                        <li>Mediolan</li>
+                    </ul>
+                </li>
+                <li>Polska – Warto odwiedzić Kraków i Zakopane.</li>
+            </ul>
+        </section>
+
+        <section id="artykuly">
+            <h2>Artykuły z podróży</h2>
+            <p>Przykładowy wynik dla hasła Rzym</p>
+            <p>W tej sekcji dzielę się wspomnieniami i doświadczeniami z podróży.</p>
+
+            <article id="weekend-w-rzymie">
+                <h3>Weekend w <mark>Rzymie</mark></h3>
+                <p>Autorka: Lena | <time datetime="2026-05-15">15 maja 2026</time></p>
+                <p>Rzym zachwycił mnie zabytkami, wąskimi uliczkami i włoską kuchnią. Największe wrażenie zrobiło na mnie Koloseum oraz spacer po historycznym centrum.</p>
+                <p>Podczas wyjazdu przekonałam się, że <q>wszystkie drogi prowadzą do Rzymu</q>. Atmosfera miasta sprawiła, że z chęcią wróciłabym tam ponownie.</p>
+                <blockquote><p>Podróż to odkrywanie miejsc, do których chce się wracać.</p></blockquote>
+                <p>W planowaniu trasy pomogły mi mapy i <abbr title="Global Positioning System">GPS</abbr>. Więcej informacji o zabytkach można znaleźć na stronie <cite>Turismo Roma</cite>.</p>
+                <h4>Co warto zobaczyć?</h4>
+                <ul><li>Koloseum</li><li>Fontannę di Trevi</li><li>Panteon</li></ul>
+            
+                <p>
+                    <label for="trudnosc-spaceru">Trudność spaceru</label>
+                    <meter id="trudnosc-spaceru" min="1" max="5" value="2"></meter>
+                    2 na 5
+                </p>
+            
+                <h4>Mapa spaceru</h4>
+
+                <p>Zacznij przy Koloseum, przejdź przez Piazza Venezia i zakończ przy Panteonie.</p>
+
+                <iframe
+                    title="Mapa centrum Rzymu"
+                    width="600"
+                    height="350"
+                    loading="lazy"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=12.472%2C41.885%2C12.499%2C41.906&amp;layer=mapnik">
+                </iframe>
+
+                <p>
+                    <a href="https://www.openstreetmap.org/#map=15/41.895/12.486">
+                        Otwórz mapę centrum Rzymu w OpenStreetMap
+                    </a>
+                </p>
+
+            
+                <h4>Plan spaceru do pobrania</h4>
+
+                <embed src="./plan-rzym.pdf"
+                       type="application/pdf"
+                       width="600"
+                       height="450">
+
+                <p>
+                    <a href="./plan-rzym.pdf">Otwórz plan spaceru w PDF</a>
+                </p>
+
+            </article>
+
+            <article id="wakacje-w-grecji">
+                <h3>Wakacje w Grecji</h3>
+                <p>Autorka: Lena | <time datetime="2026-07-10">10 lipca 2026</time></p>
+                <p>Grecja kojarzy mi się ze słońcem, błękitnym morzem i pięknymi plażami. Podczas pobytu najbardziej podobały mi się niewielkie nadmorskie miejscowości.</p>
+                <p>Chętnie wróciłabym tam, aby zobaczyć kolejne wyspy i spróbować lokalnych potraw.</p>
+            </article>
+
+            <article id="podroz-do-norwegii">
+                <h3>Podróż do Norwegii</h3>
+                <p>Autorka: Lena | <time datetime="2026-08-20">20 sierpnia 2026</time></p>
+                <p>Norwegia zachwyca majestatycznymi górami, fiordami i spokojem natury. To idealny kierunek dla osób lubiących malownicze widoki.</p>
+                <p>Najbardziej chciałabym wybrać się na pieszą wycieczkę wśród gór i zobaczyć fiordy z bliska.</p>
+                <figure>
+                    <img src="img/promoArticle.png" alt="Górski krajobraz z fiordem i napisem The Adventurer Blog" width="942" height="424">
+                    <figcaption>Krajobraz inspirujący do podróży do Norwegii.</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <section id="galeria">
+            <h2>Galeria</h2>
+
+            <figure>
+                <a href="img/galleryCover.png" target="_blank">
+                    <img src="img/galleryCover.png"
+                         alt="Grafika okładkowa galerii podróżniczej">
+                </a>
+                <figcaption>
+                    Galeria podróżnicza – grafika okładkowa przedstawiająca tematykę podróży.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <a href="img/moreArtPhoto.png" target="_blank">
+                    <img src="img/moreArtPhoto.png"
+                         alt="Górski krajobraz z jeziorem i napisem The Adventurer Blog"
+                         width="217" height="246">
+                </a>
+                <figcaption>
+                    Górskie jezioro – widok gór i wody, wykorzystany jako ilustracja bloga.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <a href="img/promoArticle.png" target="_blank">
+                    <img src="img/promoArticle.png"
+                         alt="Górski krajobraz z fiordem i napisem The Adventurer Blog"
+                         width="942" height="424">
+                </a>
+                <figcaption>
+                    Górski fiord – krajobraz wykorzystany jako ilustracja artykułu podróżniczego.
+                    <time datetime="2026-11-07">7 listopada 2026</time> – data dodania do galerii.
+                </figcaption>
+            </figure>
+        </section>
+
+        <section id="plan-podrozy">
+            <h2>Plan mojej kolejnej podróży</h2>
+            <p>Chciałabym pojechać do Japonii i zwiedzić Tokio oraz Kioto.</p>
+            
+            <ol>
+                <li>Wybór terminu – wykonane.</li>
+                <li>Rezerwacja lotu – wykonane.</li>
+                <li>Rezerwacja noclegu – wykonane.</li>
+                <li>Zaplanowanie trasy.</li>
+                <li>Pakowanie.</li>
+            </ol>
+
+            <p>
+                <label for="postep-podrozy">Postęp przygotowań</label>
+                <progress id="postep-podrozy" value="3" max="5"></progress>
+                Ukończono 3 z 5 kroków
+            </p>
+
+        
+            <table>
+                <caption>Przykładowy budżet weekendu w Rzymie dla jednej osoby</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Wydatek</th>
+                        <th scope="col">Koszt (PLN)</th>
+                        <th scope="col">Uwagi</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Lot w obie strony</th>
+                        <td>420</td>
+                        <td>Cena za jedną osobę</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Nocleg</th>
+                        <td>300</td>
+                        <td>Dwie noce</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Jedzenie</th>
+                        <td>180</td>
+                        <td>Trzy dni</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Transport miejski</th>
+                        <td>60</td>
+                        <td>Przejazdy na miejscu</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <th scope="row">Razem</th>
+                        <td>960 zł</td>
+                        <td>Budżet ćwiczeniowy</td>
+                    </tr>
+                </tfoot>
+            </table>
+
+        
+            <button type="button" id="otworz-pakowanie">
+                Otwórz listę rzeczy do spakowania
+            </button>
+
+            <dialog id="pakowanie" aria-labelledby="tytul-pakowania">
+                <h3 id="tytul-pakowania">Co spakować?</h3>
+
+                <ul>
+                    <li>Dokument tożsamości</li>
+                    <li>Butelka wody</li>
+                    <li>Wygodne buty</li>
+                    <li>Powerbank</li>
+                </ul>
+
+                <button type="button" id="zamknij-pakowanie">
+                    Zamknij
+                </button>
+            </dialog>
+
+        </section>
+    
+        <section id="faq">
+            <h2>Najczęstsze pytania</h2>
+
+            <details>
+                <summary>Gdzie zaczyna się spacer?</summary>
+                <p>Przy Koloseum. Następnie przejdź na Piazza Venezia i zakończ spacer przy Panteonie.</p>
+            </details>
+
+            <details>
+                <summary>Co zabrać na spacer?</summary>
+                <p>Wodę, wygodne buty i naładowany telefon z mapą.</p>
+            </details>
+
+            <details>
+                <summary>Gdzie znajdę całą trasę?</summary>
+                <p>Zobacz artykuł <a href="#weekend-w-rzymie">Weekend w Rzymie</a>.</p>
+            </details>
+        </section>
+
+    </main>
+
+    <article class="event">
+        <h2>Warsztaty z Reacta</h2>
+        <p><strong>Data:</strong> 14 czerwca 2025</p>
+        <p><strong>Miejsce:</strong> Aula 101</p>
+        <p>Spotkanie dla osób uczących się frameworków frontendowych.</p>
+    </article>
+
+
+    <footer>
+        <p>Kontakt: <a href="mailto:kontakt@example.com">kontakt@example.com</a></p>
+
+        <h2>Napisz do mnie</h2>
+
+        <form>
+            <fieldset>
+                <legend>Dane kontaktowe</legend>
+
+                <p>
+                    <label for="imie">Imię</label>
+                    <input type="text" id="imie" name="imie">
+                </p>
+
+                <p>
+                    <label for="email">Adres e-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Wiadomość</legend>
+
+                <p>
+                    <label for="temat">Temat</label>
+                    <input type="text" id="temat" name="temat">
+                </p>
+
+                <p>
+                    <label for="wiadomosc">Treść wiadomości</label>
+                    <textarea id="wiadomosc" name="wiadomosc" required></textarea>
+                </p>
+            </fieldset>
+
+            <button type="submit">Wyślij wiadomość</button>
+        </form>
+
+        <p><a href="#gora">Wróć na górę</a></p>
+    </footer>
+
+
+    <script>
+        const przyciskOtworz = document.getElementById("otworz-pakowanie");
+        const przyciskZamknij = document.getElementById("zamknij-pakowanie");
+        const oknoPakowania = document.getElementById("pakowanie");
+
+        przyciskOtworz.addEventListener("click", function () {
+            oknoPakowania.showModal();
+        });
+
+        przyciskZamknij.addEventListener("click", function () {
+            oknoPakowania.close();
+            przyciskOtworz.focus();
+        });
+
+        oknoPakowania.addEventListener("close", function () {
+            przyciskOtworz.focus();
+        });
+    </script>
+
+</body>
+</html>

@@ -2,3 +2,7 @@ body {
     background-color: #f4f7fa;
     color: #172c37;
 }
+
+.country-list > li {
+    margin-bottom: 0.5rem;
+}

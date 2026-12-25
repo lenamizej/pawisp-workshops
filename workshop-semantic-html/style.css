@@ -162,3 +162,41 @@ fieldset {
 object {
     max-width: 100%;
 }
+
+.post-card__badge {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: var(--color-surface);
+    font-size: 0.875rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.25rem;
+}
+
+dialog::backdrop {
+    background-color: rgb(23 44 55 / 65%);
+}
+
+@media (min-width: 40rem) {
+    .post-card__heading {
+        position: relative;
+        padding-right: 7rem;
+    }
+
+    .post-card__badge {
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+
+    .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background-color: var(--color-bg);
+    }
+
+    section,
+    article {
+        scroll-margin-top: 9rem;
+    }
+}

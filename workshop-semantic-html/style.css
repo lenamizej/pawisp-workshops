@@ -1,3 +1,11 @@
+:root {
+    --color-bg: #f4f7fa;
+    --color-surface: #ffffff;
+    --color-text: #172c37;
+    --color-accent: #145a83;
+    --color-border: #78909c;
+}
+
 *,
 *::before,
 *::after {
@@ -5,11 +13,60 @@
 }
 
 body {
-    background-color: #f4f7fa;
-    color: #172c37;
+    background-color: var(--color-bg);
+    color: var(--color-text);
     max-width: 70rem;
     margin-inline: auto;
     padding-inline: 1rem;
+    font-family: system-ui, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.75rem;
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+article p {
+    max-width: 65ch;
+}
+
+a {
+    color: var(--color-accent);
+    text-decoration: underline;
+}
+
+button,
+input[type="submit"] {
+    background-color: var(--color-accent);
+    color: var(--color-surface);
+    border: 1px solid var(--color-accent);
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    font: inherit;
+    cursor: pointer;
+}
+
+input,
+textarea,
+select {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    font: inherit;
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
 }
 
 .country-list > li {
@@ -17,8 +74,9 @@ body {
 }
 
 .post-card {
+    background-color: var(--color-surface);
     padding: 1rem;
-    border: 1px solid #78909c;
+    border: 1px solid var(--color-border);
     border-radius: 0.75rem;
 }
 

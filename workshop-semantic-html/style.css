@@ -1,10 +1,21 @@
+/* 1. Zmienne */
+
 :root {
     --color-bg: #f4f7fa;
     --color-surface: #ffffff;
     --color-text: #172c37;
     --color-accent: #145a83;
     --color-border: #78909c;
+
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --radius-sm: 0.25rem;
+    --radius-card: 0.75rem;
 }
+
+
+/* 2. Baza i typografia */
 
 *,
 *::before,
@@ -15,9 +26,6 @@
 body {
     background-color: var(--color-bg);
     color: var(--color-text);
-    max-width: 70rem;
-    margin-inline: auto;
-    padding-inline: 1rem;
     font-family: system-ui, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
@@ -44,46 +52,54 @@ a {
     text-decoration: underline;
 }
 
-button,
-input[type="submit"] {
-    background-color: var(--color-accent);
-    color: var(--color-surface);
-    border: 1px solid var(--color-accent);
-    padding: 0.5rem 1rem;
-    border-radius: 0.25rem;
-    font: inherit;
-    cursor: pointer;
-}
-
-input,
-textarea,
-select {
-    background-color: var(--color-surface);
-    color: var(--color-text);
-    border: 1px solid var(--color-border);
-    font: inherit;
-}
-
 :focus-visible {
     outline: 3px solid var(--color-accent);
     outline-offset: 3px;
 }
 
-.country-list > li {
-    margin-bottom: 0.5rem;
+img,
+svg,
+canvas {
+    max-width: 100%;
+    height: auto;
 }
 
-.post-card {
-    background-color: var(--color-surface);
-    padding: 1rem;
-    border: 1px solid var(--color-border);
-    border-radius: 0.75rem;
+object {
+    max-width: 100%;
 }
+
+
+/* 3. Układ strony */
+
+body {
+    max-width: 70rem;
+    margin-inline: auto;
+    padding-inline: var(--space-md);
+}
+
+@media (min-width: 40rem) {
+    .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background-color: var(--color-bg);
+    }
+
+    section,
+    article {
+        scroll-margin-top: 9rem;
+    }
+}
+
+
+/* 4. Komponenty */
+
+/* Nawigacja */
 
 .site-nav ul {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem 1rem;
+    gap: var(--space-sm) var(--space-md);
     padding: 0;
     list-style: none;
 }
@@ -94,9 +110,55 @@ select {
     min-height: 44px;
 }
 
+
+/* Lista krajów */
+
+.country-list > li {
+    margin-bottom: var(--space-sm);
+}
+
+
+/* Karty artykułów */
+
+.post-card {
+    background-color: var(--color-surface);
+    padding: var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+}
+
+.post-card--featured {
+    border: 2px solid var(--color-accent);
+}
+
+.post-card__badge {
+    display: inline-block;
+    background-color: var(--color-accent);
+    color: var(--color-surface);
+    font-size: 0.875rem;
+    padding: var(--space-xs) 0.75rem;
+    border-radius: var(--radius-sm);
+}
+
+@media (min-width: 40rem) {
+    .post-card--featured .post-card__title {
+        position: relative;
+        padding-right: 7rem;
+    }
+
+    .post-card__badge {
+        position: absolute;
+        top: 0;
+        right: 0;
+    }
+}
+
+
+/* Galeria */
+
 .galeria {
     display: grid;
-    gap: 1rem;
+    gap: var(--space-md);
     grid-template-columns: minmax(0, 1fr);
 }
 
@@ -109,41 +171,6 @@ select {
     width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
-    height: auto;
-}
-
-
-img,
-svg,
-canvas {
-    max-width: 100%;
-    height: auto;
-}
-
-iframe {
-    width: 100%;
-    max-width: 600px;
-    height: auto;
-    aspect-ratio: 12 / 7;
-}
-
-form input,
-form textarea,
-form select {
-    width: 100%;
-    max-width: 32rem;
-}
-
-fieldset {
-    min-width: 0;
-}
-
-.table-scroll {
-    overflow-x: auto;
-}
-
-.table-scroll table {
-    min-width: 30rem;
 }
 
 @media (min-width: 40rem) {
@@ -159,66 +186,87 @@ fieldset {
 }
 
 
-object {
-    max-width: 100%;
+/* Mapa */
+
+iframe {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    aspect-ratio: 12 / 7;
 }
 
-.post-card__badge {
-    display: inline-block;
+
+/* Tabela */
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.table-scroll table {
+    min-width: 30rem;
+}
+
+
+/* Formularz */
+
+fieldset {
+    min-width: 0;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    max-width: 32rem;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    font: inherit;
+}
+
+
+/* Przyciski */
+
+button {
     background-color: var(--color-accent);
     color: var(--color-surface);
-    font-size: 0.875rem;
-    padding: 0.25rem 0.75rem;
-    border-radius: 0.25rem;
-}
-
-dialog::backdrop {
-    background-color: rgb(23 44 55 / 65%);
-}
-
-@media (min-width: 40rem) {
-    .post-card__heading {
-        position: relative;
-        padding-right: 7rem;
-    }
-
-    .post-card__badge {
-        position: absolute;
-        top: 0;
-        right: 0;
-    }
-
-    .site-header {
-        position: sticky;
-        top: 0;
-        z-index: 10;
-        background-color: var(--color-bg);
-    }
-
-    section,
-    article {
-        scroll-margin-top: 9rem;
-    }
-}
-
-
-button,
-input[type="submit"] {
+    border: 1px solid var(--color-accent);
+    padding: var(--space-sm) var(--space-md);
+    border-radius: var(--radius-sm);
+    font: inherit;
+    cursor: pointer;
     transition: background-color 150ms ease;
 }
 
-button:hover,
-input[type="submit"]:hover {
-    background-color: #104766;
+button:hover {
+    background-color: color-mix(in srgb, var(--color-accent) 80%, black);
 }
 
-button:active,
-input[type="submit"]:active {
+button:active {
     transform: translateY(1px);
 }
 
+@media (prefers-reduced-motion: reduce) {
+    button {
+        transition: none;
+    }
+
+    button:active {
+        transform: none;
+    }
+}
+
+
+/* FAQ */
+
 details[open] > summary {
     font-weight: bold;
+}
+
+
+/* Dialog */
+
+dialog::backdrop {
+    background-color: rgb(23 44 55 / 65%);
 }
 
 @keyframes dialog-in {
@@ -240,15 +288,5 @@ dialog[open] {
 @media (prefers-reduced-motion: reduce) {
     dialog[open] {
         animation: none;
-    }
-
-    button,
-    input[type="submit"] {
-        transition: none;
-    }
-
-    button:active,
-    input[type="submit"]:active {
-        transform: none;
     }
 }
